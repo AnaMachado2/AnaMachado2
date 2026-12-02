@@ -5,8 +5,8 @@
 
 ### 🚀 Sobre Mim
 
-*   🎓 Cursando o 5º semestre de **Análise e Desenvolvimento de Sistemas** no Unieuro.
-*   💼 Atuando como **Estagiária de Tecnologia** no setor público (SEMOB-DF).
+*   🎓 Tecnóloga em **Análise e Desenvolvimento de Sistemas** no Unieuro.
+*   💼 Experiência: **Estágio de Tecnologia** na Secretaria de Transporte e Mobilidade do DF (2025 - 2026).
 *   🎯 Buscando evolução constante em lógica, desenvolvimento web/backend e gerenciamento de dados.
 
 ---
